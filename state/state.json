@@ -1,5 +1,33 @@
 {
  "pending": {
+  "6021936": {
+   "course": {
+    "certificate": "",
+    "coupon": "62051AD328E39AE3D6B3",
+    "course_id": 6021936,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Python Programming | 200+ Python Exercises | Python Projects",
+    "hours": 10.5,
+    "instructor": "Ashish Pandit",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2025-12-16",
+    "list_price": 19.99,
+    "num_reviews": 131,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.24,
+    "source": "discudemy",
+    "students": 17612,
+    "title": "Become Experts in Python | Exercises | Projects | Quiz",
+    "topics": [
+     "python"
+    ],
+    "url": "https://www.udemy.com/course/become-experts-in-python-by-exercises-by-projects/"
+   },
+   "preview_id": 79
+  },
   "6613447": {
    "course": {
     "certificate": "",
@@ -679,6 +707,35 @@
    },
    "preview_id": 76
   },
+  "u2117de31a438": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Release accepted artifacts through environments and progressive exposure using GitHub and Azure DevOps, and use Copilot to plan and implement reviewed cloud changes.",
+    "hours": 5.2,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-11-26",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "AZ-401: Deploy safely with AI-assisted automation",
+    "topics": [
+     "cloud",
+     "devops"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/az-401-deploy-safely-ai-automation/"
+   },
+   "preview_id": 80
+  },
   "u21fa6f3a1d07": {
    "course": {
     "certificate": "Free Microsoft Learn trophy",
@@ -737,6 +794,35 @@
     "url": "https://cs50.harvard.edu/ai/"
    },
    "preview_id": 39
+  },
+  "u2b27d80c46ba": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Connect OpenTelemetry and AI-assisted observability with Azure SRE Agent and bounded agentic workflows to improve operational evidence and feedback.",
+    "hours": 4.8,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-11-26",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "AZ-401: Operate and evolve agentic DevOps systems",
+    "topics": [
+     "cloud",
+     "devops"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/az-401-operate-evolve-agentic-devops/"
+   },
+   "preview_id": 81
   },
   "u2bb3d224f718": {
    "course": {
@@ -881,6 +967,34 @@
    },
    "preview_id": 51
   },
+  "u59a3f8244c48": {
+   "course": {
+    "certificate": "",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "1-2 hour courses on LLMs, agents and RAG, taught with OpenAI, Google, Anthropic and others.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "DeepLearning.AI",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "Short courses on generative AI",
+    "topics": [
+     "ai"
+    ],
+    "url": "https://www.deeplearning.ai/short-courses/"
+   },
+   "preview_id": 83
+  },
   "u5ad969e58732": {
    "course": {
     "certificate": "Free Microsoft Learn trophy",
@@ -1022,6 +1136,34 @@
     "url": "https://skills.github.com/"
    },
    "preview_id": 54
+  },
+  "u72bba1d54942": {
+   "course": {
+    "certificate": "Free certificate",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "SQL and database design with SQLite, PostgreSQL and MySQL.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Harvard University",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "CS50 SQL: Introduction to Databases",
+    "topics": [
+     "data"
+    ],
+    "url": "https://cs50.harvard.edu/sql/"
+   },
+   "preview_id": 82
   },
   "u72d021d95e1f": {
    "course": {
@@ -1831,6 +1973,7 @@
  "posted": [],
  "queue": [],
  "seen": {
+  "6021936": "2026-12-01T11:50:02.449042+00:00",
   "6613447": "2026-11-14T02:36:19.053293+00:00",
   "6615885": "2026-11-06T11:43:28.007760+00:00",
   "6627435": "2026-11-06T11:43:28.703890+00:00",
@@ -1855,14 +1998,18 @@
   "u17d6aefdaa68": "2026-11-14T02:36:21.001152+00:00",
   "u1abca2577c27": "2026-11-06T11:43:30.826122+00:00",
   "u1d444b38f00a": "2026-11-25T11:48:42.087984+00:00",
+  "u2117de31a438": "2026-12-01T11:50:03.079704+00:00",
   "u21fa6f3a1d07": "2026-11-10T02:21:45.384622+00:00",
   "u2911da51adf2": "2026-11-06T11:43:32.691047+00:00",
+  "u2b27d80c46ba": "2026-12-01T11:50:03.581493+00:00",
   "u2bb3d224f718": "2026-11-04T02:35:25.297451+00:00",
   "u31d8227ee160": "2026-11-04T02:35:26.991910+00:00",
   "u4afeb19d24cb": "2026-11-11T02:19:42.391253+00:00",
+  "u59a3f8244c48": "2026-12-01T11:50:04.610552+00:00",
   "u5faa3ca9122b": "2026-11-24T06:37:45.605150+00:00",
   "u659ec3c4208e": "2026-11-14T02:36:20.494939+00:00",
   "u70ff0dc43714": "2026-11-11T02:19:43.770032+00:00",
+  "u72bba1d54942": "2026-12-01T11:50:04.073981+00:00",
   "u72d021d95e1f": "2026-11-11T02:19:43.308093+00:00",
   "u731b5a9f42a1": "2026-11-14T02:36:19.507162+00:00",
   "u7aed151ccaa3": "2026-11-04T02:35:26.443044+00:00",
@@ -1886,6 +2033,8 @@
   "uf9f36bff2f6d": "2026-11-14T16:00:34.990611+00:00",
   "ufa7e1bb5bdcd": "2026-11-21T15:39:55.411751+00:00"
  },
- "slots_done": {},
+ "slots_done": {
+  "2026-12-01 preview 17:00": true
+ },
  "update_offset": 543331545
 }
