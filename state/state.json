@@ -168,6 +168,91 @@
    },
    "preview_id": 67
   },
+  "6656725": {
+   "course": {
+    "certificate": "",
+    "coupon": "6B5D34BCD90714B35841",
+    "course_id": 6656725,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Create a stunning professional portfolio website using AI",
+    "hours": 1.0,
+    "instructor": "Mubarok Hossen Kamil",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2025-12-24",
+    "list_price": 19.99,
+    "num_reviews": 325,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.26,
+    "source": "discudemy",
+    "students": 17219,
+    "title": "Build your Personal Portfolio Website",
+    "topics": [
+     "ai"
+    ],
+    "url": "https://www.udemy.com/course/build-your-personal-website-using-chatgpt/"
+   },
+   "preview_id": 89
+  },
+  "6893679": {
+   "course": {
+    "certificate": "",
+    "coupon": "01BB6019CC93C157A2E3",
+    "course_id": 6893679,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Hands-On Microsoft Excel Pivot Table Training for Effective Data Analysis",
+    "hours": 5.5,
+    "instructor": "Logic Labs",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2026-01-06",
+    "list_price": 19.99,
+    "num_reviews": 30,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.4,
+    "source": "onlinecourses_ooo",
+    "students": 4000,
+    "title": "Pivot Tables - Microsoft Excel Pivot Table and Data Analysis",
+    "topics": [
+     "data",
+     "excel"
+    ],
+    "url": "https://www.udemy.com/course/pivot-tables-microsoft-excel-pivot-table-and-data-analysis/"
+   },
+   "preview_id": 90
+  },
+  "6893803": {
+   "course": {
+    "certificate": "",
+    "coupon": "C37EAAE06816AB9AD129",
+    "course_id": 6893803,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "From Beginner to Advanced: Learn Microsoft Excel Formulas and Functions to Analyze Data, Create Powerful Calculations.",
+    "hours": 6.5,
+    "instructor": "Logic Labs",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2026-01-04",
+    "list_price": 19.99,
+    "num_reviews": 40,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.2625,
+    "source": "onlinecourses_ooo",
+    "students": 3117,
+    "title": "Microsoft Excel Formulas and Functions: Beginner to Advanced",
+    "topics": [
+     "excel"
+    ],
+    "url": "https://www.udemy.com/course/microsoft-excel-formulas-and-functions-beginner-to-advanced/"
+   },
+   "preview_id": 91
+  },
   "6929045": {
    "course": {
     "certificate": "",
@@ -564,6 +649,34 @@
     "url": "https://learn.microsoft.com/en-us/training/paths/build-ship-data-driven-apps-fabric-apps/"
    },
    "preview_id": 75
+  },
+  "u08e592c41b88": {
+   "course": {
+    "certificate": "",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Full web development curriculum, from HTML to full stack JavaScript or Rails.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "The Odin Project",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "The Odin Project",
+    "topics": [
+     "webdev"
+    ],
+    "url": "https://www.theodinproject.com/"
+   },
+   "preview_id": 95
   },
   "u0e397e093872": {
    "course": {
@@ -1024,6 +1137,35 @@
    },
    "preview_id": 51
   },
+  "u4f7dd672289b": {
+   "course": {
+    "certificate": "",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Top-down, code-first deep learning used by thousands of practitioners.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "fast.ai",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "Practical Deep Learning for Coders",
+    "topics": [
+     "ai",
+     "python"
+    ],
+    "url": "https://course.fast.ai/"
+   },
+   "preview_id": 94
+  },
   "u59a3f8244c48": {
    "course": {
     "certificate": "",
@@ -1363,6 +1505,35 @@
     "url": "https://cs50.harvard.edu/x/"
    },
    "preview_id": 88
+  },
+  "u82a97035702c": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Monitor and optimize operational resources in Azure SQL",
+    "hours": 2.8,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-03",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Monitor and optimize operational resources in Azure SQL",
+    "topics": [
+     "data",
+     "cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/monitor-optimize-operational-resources-sql-server/"
+   },
+   "preview_id": 93
   },
   "u85f6b69d1e01": {
    "course": {
@@ -1882,6 +2053,34 @@
    },
    "preview_id": 62
   },
+  "ue75316398dce": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Write advanced Transact-SQL queries",
+    "hours": 3.5,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-03",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Write advanced Transact-SQL queries",
+    "topics": [
+     "data"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/write-advanced-transact-sql-queries/"
+   },
+   "preview_id": 92
+  },
   "uecd9cb43e928": {
    "course": {
     "certificate": "Free to learn; exam fee for certificate",
@@ -2121,30 +2320,39 @@
   "6021936": "2026-12-01T11:50:02.449042+00:00",
   "6077127": "2026-12-03T12:07:07.382579+00:00",
   "6630829": "2026-11-24T06:37:43.442162+00:00",
+  "6656725": "2026-12-17T06:38:26.756433+00:00",
+  "6893679": "2026-12-17T06:38:27.443625+00:00",
+  "6893803": "2026-12-17T06:38:28.119539+00:00",
   "7004091": "2026-11-24T06:37:44.048802+00:00",
   "7004151": "2026-11-24T06:37:44.540059+00:00",
   "7104805": "2026-11-25T11:48:40.602495+00:00",
   "u007f4e99668e": "2026-11-24T06:37:46.122928+00:00",
   "u0098b095a0f2": "2026-11-25T11:48:41.369326+00:00",
+  "u08e592c41b88": "2026-12-17T06:38:30.982551+00:00",
   "u0e397e093872": "2026-11-24T06:37:45.099338+00:00",
   "u11836a258da3": "2026-12-03T12:07:08.048945+00:00",
   "u156c90a43ab7": "2026-11-21T15:39:54.898941+00:00",
   "u1d444b38f00a": "2026-11-25T11:48:42.087984+00:00",
   "u2117de31a438": "2026-12-01T11:50:03.079704+00:00",
   "u2b27d80c46ba": "2026-12-01T11:50:03.581493+00:00",
+  "u4f7dd672289b": "2026-12-17T06:38:30.249992+00:00",
   "u59a3f8244c48": "2026-12-01T11:50:04.610552+00:00",
   "u5faa3ca9122b": "2026-11-24T06:37:45.605150+00:00",
   "u72bba1d54942": "2026-12-01T11:50:04.073981+00:00",
   "u7d7431bd6923": "2026-12-03T12:07:10.117195+00:00",
+  "u82a97035702c": "2026-12-17T06:38:29.577240+00:00",
   "u97c1a52e1c1b": "2026-11-21T15:39:56.436603+00:00",
   "ua027505474f5": "2026-11-24T06:37:46.612397+00:00",
   "uc77b41f32e6d": "2026-12-03T12:07:09.455416+00:00",
   "ud1be5d4b0c62": "2026-12-03T12:07:08.746400+00:00",
   "ud7e3718de442": "2026-11-25T11:48:42.769750+00:00",
+  "ue75316398dce": "2026-12-17T06:38:28.843045+00:00",
   "uecd9cb43e928": "2026-11-25T11:48:43.469796+00:00",
   "uf606f9314f0a": "2026-11-21T15:39:55.955582+00:00",
   "ufa7e1bb5bdcd": "2026-11-21T15:39:55.411751+00:00"
  },
- "slots_done": {},
+ "slots_done": {
+  "2026-12-17 preview 12:00": true
+ },
  "update_offset": 543331545
 }
