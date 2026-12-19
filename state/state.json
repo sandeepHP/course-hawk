@@ -593,6 +593,36 @@
    },
    "preview_id": 60
   },
+  "7435519": {
+   "course": {
+    "certificate": "",
+    "coupon": "C59810997DCC16CFA760",
+    "course_id": 7435519,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Master Python, Generative AI, RAG, AI Agents, MCP, LangGraph, FastAPI, Docker and Enterprise AI Deployment",
+    "hours": 1.5,
+    "instructor": "Learning Technologies [120000+ Students worldwide]",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2026-11-23",
+    "list_price": 0.0,
+    "num_reviews": 50,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.5612245,
+    "source": "discudemy",
+    "students": 2101,
+    "title": "Forward Deployed Engineer (FDE) Crash course 2027-28",
+    "topics": [
+     "python",
+     "ai",
+     "devops"
+    ],
+    "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/"
+   },
+   "preview_id": 96
+  },
   "u007f4e99668e": {
    "course": {
     "certificate": "",
@@ -1109,6 +1139,34 @@
    },
    "preview_id": 9
   },
+  "u3eadfa87ae8c": {
+   "course": {
+    "certificate": "",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "12 weeks, 24 lessons on AI, from neural networks to computer vision.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "AI for Beginners",
+    "topics": [
+     "ai"
+    ],
+    "url": "https://github.com/microsoft/AI-For-Beginners"
+   },
+   "preview_id": 99
+  },
   "u4afeb19d24cb": {
    "course": {
     "certificate": "Free Microsoft Learn trophy",
@@ -1165,6 +1223,34 @@
     "url": "https://course.fast.ai/"
    },
    "preview_id": 94
+  },
+  "u561a62ef0b6e": {
+   "course": {
+    "certificate": "",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Interactive SQL lessons right in the browser.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "SQLBolt",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "SQLBolt",
+    "topics": [
+     "data"
+    ],
+    "url": "https://sqlbolt.com/"
+   },
+   "preview_id": 100
   },
   "u59a3f8244c48": {
    "course": {
@@ -1335,6 +1421,34 @@
     "url": "https://skills.github.com/"
    },
    "preview_id": 54
+  },
+  "u715f693e18e6": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Learn about Azure VMware Solution, how to deploy the resource, and how to migrate VMware virtual machines on-premises.",
+    "hours": 4.8,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-08",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Run VMware resources on Azure VMware Solution",
+    "topics": [
+     "cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/run-vmware-workloads-azure-vmware-solution/"
+   },
+   "preview_id": 98
   },
   "u72bba1d54942": {
    "course": {
@@ -1676,6 +1790,35 @@
     "url": "https://developers.google.com/machine-learning/crash-course"
    },
    "preview_id": 73
+  },
+  "ua6fc34b784d7": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Learn how to develop generative AI apps in Microsoft Foundry. (AI-3016)",
+    "hours": 6.9,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-09",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Develop generative AI apps in Azure",
+    "topics": [
+     "ai",
+     "cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/develop-generative-ai-apps/"
+   },
+   "preview_id": 97
   },
   "ub1b51e824b2f": {
    "course": {
@@ -2326,6 +2469,7 @@
   "7004091": "2026-11-24T06:37:44.048802+00:00",
   "7004151": "2026-11-24T06:37:44.540059+00:00",
   "7104805": "2026-11-25T11:48:40.602495+00:00",
+  "7435519": "2026-12-19T07:04:45.783515+00:00",
   "u007f4e99668e": "2026-11-24T06:37:46.122928+00:00",
   "u0098b095a0f2": "2026-11-25T11:48:41.369326+00:00",
   "u08e592c41b88": "2026-12-17T06:38:30.982551+00:00",
@@ -2335,14 +2479,18 @@
   "u1d444b38f00a": "2026-11-25T11:48:42.087984+00:00",
   "u2117de31a438": "2026-12-01T11:50:03.079704+00:00",
   "u2b27d80c46ba": "2026-12-01T11:50:03.581493+00:00",
+  "u3eadfa87ae8c": "2026-12-19T07:04:47.567259+00:00",
   "u4f7dd672289b": "2026-12-17T06:38:30.249992+00:00",
+  "u561a62ef0b6e": "2026-12-19T07:04:48.180131+00:00",
   "u59a3f8244c48": "2026-12-01T11:50:04.610552+00:00",
   "u5faa3ca9122b": "2026-11-24T06:37:45.605150+00:00",
+  "u715f693e18e6": "2026-12-19T07:04:46.981876+00:00",
   "u72bba1d54942": "2026-12-01T11:50:04.073981+00:00",
   "u7d7431bd6923": "2026-12-03T12:07:10.117195+00:00",
   "u82a97035702c": "2026-12-17T06:38:29.577240+00:00",
   "u97c1a52e1c1b": "2026-11-21T15:39:56.436603+00:00",
   "ua027505474f5": "2026-11-24T06:37:46.612397+00:00",
+  "ua6fc34b784d7": "2026-12-19T07:04:46.405575+00:00",
   "uc77b41f32e6d": "2026-12-03T12:07:09.455416+00:00",
   "ud1be5d4b0c62": "2026-12-03T12:07:08.746400+00:00",
   "ud7e3718de442": "2026-11-25T11:48:42.769750+00:00",
@@ -2352,7 +2500,8 @@
   "ufa7e1bb5bdcd": "2026-11-21T15:39:55.411751+00:00"
  },
  "slots_done": {
-  "2026-12-17 preview 12:00": true
+  "2026-12-17 preview 12:00": true,
+  "2026-12-19 preview 12:00": true
  },
  "update_offset": 543331545
 }
