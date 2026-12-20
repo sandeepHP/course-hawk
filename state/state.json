@@ -1,5 +1,33 @@
 {
  "pending": {
+  "1846476": {
+   "course": {
+    "certificate": "",
+    "coupon": "2026DECAA",
+    "course_id": 1846476,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Build Real World Terraform & OpenTofu Skills with 7+ Projects and Prepare for official Certification | School of Devops®",
+    "hours": 12.0,
+    "instructor": "Agentix Academy | School of Devops",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2026-09-22",
+    "list_price": 19.99,
+    "num_reviews": 62,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.2,
+    "source": "onlinecourses_ooo",
+    "students": 13559,
+    "title": "Ultimate Terraform and OpenTofu Bootcamp by School of Devops",
+    "topics": [
+     "devops"
+    ],
+    "url": "https://www.udemy.com/course/ultimate-terraform-bootcamp/"
+   },
+   "preview_id": 102
+  },
   "6021936": {
    "course": {
     "certificate": "",
@@ -55,6 +83,34 @@
     "url": "https://www.udemy.com/course/executive-office-assistant/"
    },
    "preview_id": 84
+  },
+  "6550789": {
+   "course": {
+    "certificate": "",
+    "coupon": "2026DECAA",
+    "course_id": 6550789,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Build Complete DevSecOps Pipeline with Container Based Delivery, CI/CD on Kubernetes with all Open Source Tools",
+    "hours": 10.0,
+    "instructor": "Gourav J. Shah",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2026-11-16",
+    "list_price": 19.99,
+    "num_reviews": 24,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.4583335,
+    "source": "onlinecourses_ooo",
+    "students": 15727,
+    "title": "Ultimate DevSecOps Bootcamp by School of Devops",
+    "topics": [
+     "devops"
+    ],
+    "url": "https://www.udemy.com/course/ultimate_devsecops_bootcamp/"
+   },
+   "preview_id": 101
   },
   "6613447": {
    "course": {
@@ -1053,6 +1109,34 @@
    },
    "preview_id": 30
   },
+  "u2d11aab4b937": {
+   "course": {
+    "certificate": "Free certificate",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Python from zero, with problem sets and a final project.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Harvard University",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "CS50P: Introduction to Programming with Python",
+    "topics": [
+     "python"
+    ],
+    "url": "https://cs50.harvard.edu/python/"
+   },
+   "preview_id": 105
+  },
   "u31d8227ee160": {
    "course": {
     "certificate": "Free certificate",
@@ -1080,6 +1164,34 @@
     "url": "https://www.kaggle.com/learn/python"
    },
    "preview_id": 33
+  },
+  "u37f38f6b87f5": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Learn the fundamentals of deep learning with TensorFlow! This beginner friendly learning path will introduce key concepts to building machine learning models.",
+    "hours": 2.8,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-09",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "TensorFlow fundamentals",
+    "topics": [
+     "ai"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/tensorflow-fundamentals/"
+   },
+   "preview_id": 104
   },
   "u38e095b6f47a": {
    "course": {
@@ -1251,6 +1363,34 @@
     "url": "https://sqlbolt.com/"
    },
    "preview_id": 100
+  },
+  "u56f46bcda303": {
+   "course": {
+    "certificate": "Free certificate",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "React, Node.js, GraphQL, TypeScript and testing, project based.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "University of Helsinki",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "Full Stack Open",
+    "topics": [
+     "webdev"
+    ],
+    "url": "https://fullstackopen.com/en/"
+   },
+   "preview_id": 106
   },
   "u59a3f8244c48": {
    "course": {
@@ -1993,6 +2133,35 @@
    },
    "preview_id": 27
   },
+  "uc35c132cbf68": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Use generative AI vision and Content Understanding in Azure to extract insights from visual data.",
+    "hours": 7.1,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-09",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Extract insights from visual data on Azure",
+    "topics": [
+     "ai",
+     "cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/insight-visual-data/"
+   },
+   "preview_id": 103
+  },
   "uc40daf7cc775": {
    "course": {
     "certificate": "",
@@ -2460,8 +2629,10 @@
  "posted": [],
  "queue": [],
  "seen": {
+  "1846476": "2026-12-20T02:24:34.951364+00:00",
   "6021936": "2026-12-01T11:50:02.449042+00:00",
   "6077127": "2026-12-03T12:07:07.382579+00:00",
+  "6550789": "2026-12-20T02:24:34.283315+00:00",
   "6630829": "2026-11-24T06:37:43.442162+00:00",
   "6656725": "2026-12-17T06:38:26.756433+00:00",
   "6893679": "2026-12-17T06:38:27.443625+00:00",
@@ -2479,9 +2650,12 @@
   "u1d444b38f00a": "2026-11-25T11:48:42.087984+00:00",
   "u2117de31a438": "2026-12-01T11:50:03.079704+00:00",
   "u2b27d80c46ba": "2026-12-01T11:50:03.581493+00:00",
+  "u2d11aab4b937": "2026-12-20T02:24:36.925263+00:00",
+  "u37f38f6b87f5": "2026-12-20T02:24:36.275623+00:00",
   "u3eadfa87ae8c": "2026-12-19T07:04:47.567259+00:00",
   "u4f7dd672289b": "2026-12-17T06:38:30.249992+00:00",
   "u561a62ef0b6e": "2026-12-19T07:04:48.180131+00:00",
+  "u56f46bcda303": "2026-12-20T02:24:37.586909+00:00",
   "u59a3f8244c48": "2026-12-01T11:50:04.610552+00:00",
   "u5faa3ca9122b": "2026-11-24T06:37:45.605150+00:00",
   "u715f693e18e6": "2026-12-19T07:04:46.981876+00:00",
@@ -2491,6 +2665,7 @@
   "u97c1a52e1c1b": "2026-11-21T15:39:56.436603+00:00",
   "ua027505474f5": "2026-11-24T06:37:46.612397+00:00",
   "ua6fc34b784d7": "2026-12-19T07:04:46.405575+00:00",
+  "uc35c132cbf68": "2026-12-20T02:24:35.637011+00:00",
   "uc77b41f32e6d": "2026-12-03T12:07:09.455416+00:00",
   "ud1be5d4b0c62": "2026-12-03T12:07:08.746400+00:00",
   "ud7e3718de442": "2026-11-25T11:48:42.769750+00:00",
@@ -2501,7 +2676,8 @@
  },
  "slots_done": {
   "2026-12-17 preview 12:00": true,
-  "2026-12-19 preview 12:00": true
+  "2026-12-19 preview 12:00": true,
+  "2026-12-20 preview 07:30": true
  },
  "update_offset": 543331545
 }
