@@ -935,6 +935,34 @@
    },
    "preview_id": 38
   },
+  "u1d2d41b6e0e1": {
+   "course": {
+    "certificate": "",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "AWS's official prep course for the Cloud Practitioner exam.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "AWS Skill Builder",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "AWS Cloud Practitioner Essentials",
+    "topics": [
+     "cloud"
+    ],
+    "url": "https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials"
+   },
+   "preview_id": 110
+  },
   "u1d444b38f00a": {
    "course": {
     "certificate": "Free Microsoft Learn trophy",
@@ -1420,6 +1448,34 @@
    },
    "preview_id": 83
   },
+  "u5a381faf6993": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "This course supports educators in exploring how Microsoft AI tools can be thoughtfully used in special education environments to reduce administrative demands, strengthen accessibility, and support clear communication with families. Throughout the learning path, responsible use of AI, privacy, and transparency are emphasized so educators can determine when and how AI fits into their practice in ways that align with student needs and professional values.",
+    "hours": 2.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-22",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "AI in special education",
+    "topics": [
+     "ai"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/ai-in-special-education/"
+   },
+   "preview_id": 107
+  },
   "u5ad969e58732": {
    "course": {
     "certificate": "Free Microsoft Learn trophy",
@@ -1504,6 +1560,34 @@
     "url": "https://huggingface.co/learn/deep-rl-course"
    },
    "preview_id": 58
+  },
+  "u68108e677fdb": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Learn core PowerScribe One workflows for attending radiologists, including cloud speech dictation, report creation, and clinical documentation quality tools.",
+    "hours": 1.9,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-16",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Attending radiologist workflow foundations",
+    "topics": [
+     "cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/powerscribe-one-attending-radiologist-workflow-foundations/"
+   },
+   "preview_id": 108
   },
   "u70dca3ac0523": {
    "course": {
@@ -2624,6 +2708,36 @@
     "url": "https://learn.microsoft.com/en-us/training/paths/az-401-devops-foundations-prerequisites/"
    },
    "preview_id": 64
+  },
+  "ufd34f0a0a1a0": {
+   "course": {
+    "certificate": "Free certificate",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Thousands of hours of lessons and projects, each path ending in a certification.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "freeCodeCamp",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "Free certifications: web, JavaScript, Python, data",
+    "topics": [
+     "webdev",
+     "python",
+     "data"
+    ],
+    "url": "https://www.freecodecamp.org/learn/"
+   },
+   "preview_id": 109
   }
  },
  "posted": [],
@@ -2639,6 +2753,7 @@
   "7435519": "2026-12-19T07:04:45.783515+00:00",
   "u08e592c41b88": "2026-12-17T06:38:30.982551+00:00",
   "u11836a258da3": "2026-12-03T12:07:08.048945+00:00",
+  "u1d2d41b6e0e1": "2026-12-27T15:52:00.112247+00:00",
   "u2117de31a438": "2026-12-01T11:50:03.079704+00:00",
   "u2b27d80c46ba": "2026-12-01T11:50:03.581493+00:00",
   "u2d11aab4b937": "2026-12-20T02:24:36.925263+00:00",
@@ -2648,6 +2763,8 @@
   "u561a62ef0b6e": "2026-12-19T07:04:48.180131+00:00",
   "u56f46bcda303": "2026-12-20T02:24:37.586909+00:00",
   "u59a3f8244c48": "2026-12-01T11:50:04.610552+00:00",
+  "u5a381faf6993": "2026-12-27T15:51:58.141165+00:00",
+  "u68108e677fdb": "2026-12-27T15:51:58.798656+00:00",
   "u715f693e18e6": "2026-12-19T07:04:46.981876+00:00",
   "u72bba1d54942": "2026-12-01T11:50:04.073981+00:00",
   "u7d7431bd6923": "2026-12-03T12:07:10.117195+00:00",
@@ -2656,8 +2773,11 @@
   "uc35c132cbf68": "2026-12-20T02:24:35.637011+00:00",
   "uc77b41f32e6d": "2026-12-03T12:07:09.455416+00:00",
   "ud1be5d4b0c62": "2026-12-03T12:07:08.746400+00:00",
-  "ue75316398dce": "2026-12-17T06:38:28.843045+00:00"
+  "ue75316398dce": "2026-12-17T06:38:28.843045+00:00",
+  "ufd34f0a0a1a0": "2026-12-27T15:51:59.415241+00:00"
  },
- "slots_done": {},
+ "slots_done": {
+  "2026-12-27 preview 21:00": true
+ },
  "update_offset": 543331545
 }
