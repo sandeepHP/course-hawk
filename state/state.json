@@ -28,6 +28,35 @@
    },
    "preview_id": 102
   },
+  "5446348": {
+   "course": {
+    "certificate": "",
+    "coupon": "LARAVECOFFEE75",
+    "course_id": 5446348,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Build Complete Coffee Shop Management System with Laravel MySQL and Bootstrap and Level up your Web Development Skills",
+    "hours": 9.0,
+    "instructor": "Web Coding",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2024-06-05",
+    "list_price": 49.99,
+    "num_reviews": 146,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.49,
+    "source": "discudemy",
+    "students": 24343,
+    "title": "PHP Laravel: Build Coffee Shop Management System",
+    "topics": [
+     "data",
+     "webdev"
+    ],
+    "url": "https://www.udemy.com/course/php-laravel-2023-build-coffee-shop-management-system/"
+   },
+   "preview_id": 111
+  },
   "6021936": {
    "course": {
     "certificate": "",
@@ -591,6 +620,34 @@
     "url": "https://www.udemy.com/course/ab-100-microsoft-certified-agentic-ai-business-solutions-h/"
    },
    "preview_id": 74
+  },
+  "7126561": {
+   "course": {
+    "certificate": "",
+    "coupon": "C11E7F7101185CF79E67",
+    "course_id": 7126561,
+    "currency": "USD",
+    "expires_text": "",
+    "headline": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course | AZ-900, Microsoft Azure Fundamentals AZ900, Azure AZ900, AZ-900",
+    "hours": 0.0,
+    "instructor": "Codaming • 300k+ Learners Worldwide",
+    "kind": "coupon",
+    "language": "english",
+    "last_updated": "2026-08-13",
+    "list_price": 0.0,
+    "num_reviews": 207,
+    "price": 0.0,
+    "provider": "Udemy",
+    "rating": 4.4076924,
+    "source": "discudemy",
+    "students": 9795,
+    "title": "Bootcamp AZ-900: Microsoft Azure Fundamentals Course",
+    "topics": [
+     "cloud"
+    ],
+    "url": "https://www.udemy.com/course/bootcamp-az-900-microsoft-azure-fundamentals/"
+   },
+   "preview_id": 112
   },
   "7226295": {
    "course": {
@@ -1279,6 +1336,35 @@
    },
    "preview_id": 9
   },
+  "u3a4a4a1279db": {
+   "course": {
+    "certificate": "Free certificate",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Charts with seaborn that tell a clear story.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Kaggle Learn",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "Data Visualization",
+    "topics": [
+     "data",
+     "python"
+    ],
+    "url": "https://www.kaggle.com/learn/data-visualization"
+   },
+   "preview_id": 116
+  },
   "u3eadfa87ae8c": {
    "course": {
     "certificate": "",
@@ -1814,6 +1900,34 @@
     "url": "https://developers.google.com/edu/python"
    },
    "preview_id": 32
+  },
+  "u7c43a52dfe42": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Learn how to automate endpoint management with PowerShell and Microsoft Graph, optimize device management using AI and Copilot, and monitor and optimize endpoint performance using Microsoft Intune.",
+    "hours": 2.6,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-18",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Automate and optimize endpoint management using Microsoft Intune",
+    "topics": [
+     "ai"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/automate-optimize-endpoint-management-intune/"
+   },
+   "preview_id": 114
   },
   "u7d7431bd6923": {
    "course": {
@@ -2392,6 +2506,34 @@
    },
    "preview_id": 77
   },
+  "udcb9882f567e": {
+   "course": {
+    "certificate": "Free Microsoft Learn trophy",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Learn core PowerScribe One workflows for resident radiologists, including cloud speech dictation, report creation, and clinical documentation quality tools.",
+    "hours": 1.4,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "2026-12-16",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Microsoft Learn",
+    "rating": 0.0,
+    "source": "ms_learn",
+    "students": 0,
+    "title": "Resident radiologist workflow foundations",
+    "topics": [
+     "cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/powerscribe-one-resident-radiologist-workflow-foundations/"
+   },
+   "preview_id": 113
+  },
   "ue2519171ae01": {
    "course": {
     "certificate": "",
@@ -2420,6 +2562,34 @@
     "url": "https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux"
    },
    "preview_id": 21
+  },
+  "ue47d68286b94": {
+   "course": {
+    "certificate": "Free certificate",
+    "coupon": "",
+    "course_id": null,
+    "currency": "INR",
+    "expires_text": "",
+    "headline": "Security for everyone: accounts, data, systems and software.",
+    "hours": 0.0,
+    "instructor": "",
+    "kind": "free",
+    "language": "english",
+    "last_updated": "",
+    "list_price": 0.0,
+    "num_reviews": 0,
+    "price": null,
+    "provider": "Harvard University",
+    "rating": 0.0,
+    "source": "catalog",
+    "students": 0,
+    "title": "CS50 Cybersecurity",
+    "topics": [
+     "cybersecurity"
+    ],
+    "url": "https://cs50.harvard.edu/cybersecurity/"
+   },
+   "preview_id": 115
   },
   "ue647496b03be": {
    "course": {
@@ -2744,12 +2914,14 @@
  "queue": [],
  "seen": {
   "1846476": "2026-12-20T02:24:34.951364+00:00",
+  "5446348": "2026-12-29T16:08:43.603136+00:00",
   "6021936": "2026-12-01T11:50:02.449042+00:00",
   "6077127": "2026-12-03T12:07:07.382579+00:00",
   "6550789": "2026-12-20T02:24:34.283315+00:00",
   "6656725": "2026-12-17T06:38:26.756433+00:00",
   "6893679": "2026-12-17T06:38:27.443625+00:00",
   "6893803": "2026-12-17T06:38:28.119539+00:00",
+  "7126561": "2026-12-29T16:08:44.292536+00:00",
   "7435519": "2026-12-19T07:04:45.783515+00:00",
   "u08e592c41b88": "2026-12-17T06:38:30.982551+00:00",
   "u11836a258da3": "2026-12-03T12:07:08.048945+00:00",
@@ -2758,6 +2930,7 @@
   "u2b27d80c46ba": "2026-12-01T11:50:03.581493+00:00",
   "u2d11aab4b937": "2026-12-20T02:24:36.925263+00:00",
   "u37f38f6b87f5": "2026-12-20T02:24:36.275623+00:00",
+  "u3a4a4a1279db": "2026-12-29T16:08:49.316030+00:00",
   "u3eadfa87ae8c": "2026-12-19T07:04:47.567259+00:00",
   "u4f7dd672289b": "2026-12-17T06:38:30.249992+00:00",
   "u561a62ef0b6e": "2026-12-19T07:04:48.180131+00:00",
@@ -2767,17 +2940,21 @@
   "u68108e677fdb": "2026-12-27T15:51:58.798656+00:00",
   "u715f693e18e6": "2026-12-19T07:04:46.981876+00:00",
   "u72bba1d54942": "2026-12-01T11:50:04.073981+00:00",
+  "u7c43a52dfe42": "2026-12-29T16:08:45.628867+00:00",
   "u7d7431bd6923": "2026-12-03T12:07:10.117195+00:00",
   "u82a97035702c": "2026-12-17T06:38:29.577240+00:00",
   "ua6fc34b784d7": "2026-12-19T07:04:46.405575+00:00",
   "uc35c132cbf68": "2026-12-20T02:24:35.637011+00:00",
   "uc77b41f32e6d": "2026-12-03T12:07:09.455416+00:00",
   "ud1be5d4b0c62": "2026-12-03T12:07:08.746400+00:00",
+  "udcb9882f567e": "2026-12-29T16:08:44.967592+00:00",
+  "ue47d68286b94": "2026-12-29T16:08:46.290660+00:00",
   "ue75316398dce": "2026-12-17T06:38:28.843045+00:00",
   "ufd34f0a0a1a0": "2026-12-27T15:51:59.415241+00:00"
  },
  "slots_done": {
-  "2026-12-27 preview 21:00": true
+  "2026-12-27 preview 21:00": true,
+  "2026-12-29 preview 21:00": true
  },
  "update_offset": 543331545
 }
